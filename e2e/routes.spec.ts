@@ -1,0 +1,61 @@
+import { expect, test } from "@playwright/test";
+
+const pages: [string, string][] = [
+  ["/", "A website as good as"],
+  ["/contact", ""],
+  ["/work/landon-co", "Landon & Co"],
+  ["/work/om-jewellers", "Om Jewellers"],
+  ["/work/octoreal", "Octoreal"],
+  ["/privacy", "Privacy policy"],
+  ["/how-i-work", "Terms of business"],
+  ["/terms", "Terms of service"],
+];
+
+for (const [path, h1] of pages) {
+  test(`${path} responds 200 with one h1`, async ({ page }) => {
+    const res = await page.goto(path);
+    expect(res?.status()).toBe(200);
+    const headings = page.getByRole("heading", { level: 1 });
+    await expect(headings).toHaveCount(1);
+    if (h1) await expect(headings).toContainText(h1);
+  });
+}
+
+for (const path of ["/work/nope", "/some/old/link"]) {
+  test(`${path} shows the 404 page`, async ({ page }) => {
+    const res = await page.goto(path);
+    expect(res?.status()).toBe(404);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "This page isn’t here.",
+    );
+  });
+}
+
+for (const width of [320, 390, 768, 1024, 1440]) {
+  test(`no sideways scroll at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const [path] of pages) {
+      await page.goto(path);
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - window.innerWidth,
+      );
+      expect(overflow, `${path} at ${width}px`).toBeLessThanOrEqual(0);
+    }
+  });
+}
+
+test("Start a project on /contact rings the form instead of reloading", async ({
+  page,
+}) => {
+  await page.goto("/contact");
+  const url = page.url();
+  await page
+    .getByRole("banner")
+    .getByRole("link", { name: "Start a project" })
+    .click();
+  expect(page.url()).toBe(url);
+  await expect(page.locator("#contact-form")).toHaveAttribute(
+    "data-ringing",
+    "true",
+  );
+});
