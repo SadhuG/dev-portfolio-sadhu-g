@@ -121,3 +121,31 @@
     outline-offset: 2px;
   }
 }
+
+/* Page width: 1152 px of content, 144 px margins at 1440, 20 px gutters on phones. */
+:root {
+  --gutter: 20px;
+  --header: 72px;
+}
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 40px;
+    --header: 80px;
+  }
+}
+@utility wrap {
+  width: 100%;
+  max-width: calc(1152px + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--header) + 16px);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
