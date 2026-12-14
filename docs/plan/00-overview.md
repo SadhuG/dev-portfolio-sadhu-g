@@ -33,7 +33,7 @@
 
 | # | Phase | Summary | Status |
 |---|---|---|---|
-| 01 | [Foundation](01-foundation.md) | Upgrade every package, strip the old site, set tokens, fonts, Prettier, Vitest and Playwright. | not started |
+| 01 | [Foundation](01-foundation.md) | Upgrade every package, strip the old site, set tokens, fonts, Prettier, Vitest and Playwright. | done |
 | 02 | [Assets](02-assets.md) | Export images, scenes, textures and logos from Figma/brand kit into `public/`. | not started |
 | 03 | [Site shell](03-site-shell.md) | Top bar, phone menu, footer D, buttons and the shared page frame. | not started |
 | 04 | [Homepage](04-homepage.md) | Hero, work rows, services, process, about, contact section. | not started |
