@@ -35,9 +35,9 @@
 |---|---|---|---|
 | 01 | [Foundation](01-foundation.md) | Upgrade every package, strip the old site, set tokens, fonts, Prettier, Vitest and Playwright. | done |
 | 02 | [Assets](02-assets.md) | Export images, scenes, textures and logos from Figma/brand kit into `public/`. | done |
-| 03 | [Site shell](03-site-shell.md) | Top bar, phone menu, footer D, buttons and the shared page frame. | not started |
-| 04 | [Homepage](04-homepage.md) | Hero, work rows, services, process, about, contact section. | not started |
-| 05 | [Contact form](05-contact-form.md) | Form, validation, Formspree sending, /contact states including Sent and the ring. | not started |
-| 06 | [Case studies](06-case-studies.md) | One template, three content files, next-project loop. | not started |
-| 07 | [Legal and 404](07-legal-and-404.md) | Legal layout, /privacy, /how-i-work, /terms, not-found page. | not started |
-| 08 | [Polish and QA](08-polish-qa.md) | Metadata, OG, sitemap, favicons, a11y/Lighthouse, full visual pass, copy review list. | not started |
+| 03 | [Site shell](03-site-shell.md) | Top bar, phone menu, footer D, buttons and the shared page frame. | done |
+| 04 | [Homepage](04-homepage.md) | Hero, work rows, services, process, about, contact section. | done |
+| 05 | [Contact form](05-contact-form.md) | Form, validation, Formspree sending, /contact states including Sent and the ring. | done |
+| 06 | [Case studies](06-case-studies.md) | One template, three content files, next-project loop. | done |
+| 07 | [Legal and 404](07-legal-and-404.md) | Legal layout, /privacy, /how-i-work, /terms, not-found page. | done |
+| 08 | [Polish and QA](08-polish-qa.md) | Metadata, OG, sitemap, favicons, a11y/Lighthouse, full visual pass, copy review list. | done |

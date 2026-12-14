@@ -10,7 +10,7 @@ export function Logo({ variant = "cobalt" }: { variant?: "cobalt" | "white" }) {
         alt=""
         width={423}
         height={84}
-        priority
+        loading="eager"
         className="h-6 w-auto lg:h-7"
       />
     </Link>

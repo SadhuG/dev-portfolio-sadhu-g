@@ -23,11 +23,13 @@ export function ResponsiveImage({
   priority,
   className,
 }: Props) {
+  // Next 16: with art direction, keep lazy loading (only the matching source downloads) and
+  // mark the LCP image with fetchPriority instead of the deprecated `priority`.
+  // Quality stays at Next 16's default (75); anything else needs images.qualities in next.config.
   const common = {
     alt,
     sizes: sizes ?? "(min-width: 1024px) 1152px, 100vw",
-    priority,
-    quality: 85,
+    fetchPriority: priority ? ("high" as const) : undefined,
   };
   const {
     props: { srcSet: desktopSet },

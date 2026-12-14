@@ -10,7 +10,8 @@ import { PhoneMenu } from "./phone-menu";
 import { StartProjectLink } from "./start-project-link";
 
 export function TopBar() {
-  const onHome = usePathname() === "/";
+  const pathname = usePathname();
+  const onHome = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -28,7 +29,8 @@ export function TopBar() {
       )}
     >
       <div className="wrap flex h-[var(--header)] items-center gap-3">
-        <PhoneMenu />
+        {/* Remount on every route change so the menu never stays open after Back/Forward. */}
+        <PhoneMenu key={pathname} />
         <Logo />
         <nav aria-label="Main" className="ml-auto hidden lg:block">
           <ul className="flex gap-8">

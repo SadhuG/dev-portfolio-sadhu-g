@@ -4,6 +4,9 @@ import { Hero } from "@/components/home/hero";
 import { Process } from "@/components/home/process";
 import { Services } from "@/components/home/services";
 import { Work } from "@/components/home/work";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (

@@ -18,7 +18,7 @@ export function PhoneMenu() {
   const pathname = usePathname();
   const onHome = pathname === "/";
   const [open, setOpen] = useState(false);
-  // Every link below closes the menu itself, so no route-change effect is needed.
+  // Links close the menu themselves; TopBar remounts it on route changes (Back/Forward).
 
   return (
     <Dialog.Root open={open} onOpenChange={setOpen}>

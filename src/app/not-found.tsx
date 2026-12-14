@@ -27,6 +27,8 @@ export default function NotFound() {
           alt=""
           width={1088}
           height={540}
+          sizes="(min-width: 1024px) 544px, 304px"
+          loading="eager"
           className="absolute top-[9px] left-[9px] h-[151px] w-auto lg:top-4 lg:left-4 lg:h-[270px]"
         />
         <span className="absolute top-0 left-0 text-[168px] leading-[0.9] font-medium tracking-[-0.06em] lg:text-[300px]">

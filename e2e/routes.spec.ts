@@ -59,3 +59,14 @@ test("Start a project on /contact rings the form instead of reloading", async ({
     "true",
   );
 });
+
+test("phone menu closes when the visitor goes Back", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.goto("/privacy");
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await expect(page.getByRole("dialog", { name: "Menu" })).toBeVisible();
+  await page.goBack();
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+});
