@@ -16,7 +16,7 @@
 
 - [ ] `src/content/case-studies/{landon,om-jewellers,octoreal}.ts` (copy extracted from frames) + `index.ts` with `caseStudies`, `getCaseStudy(slug)`, `nextCaseStudy(slug)`.
 - [ ] Tests `tests/case-studies.test.ts`: `nextCaseStudy` loops through all three and back; every slug is unique and matches the Sitemap; `getCaseStudy('nope')` is undefined.
-- [ ] `src/components/case-study/{header,deliverables,outcome,ending,next-project}.tsx`; route `src/app/[slug]/page.tsx` with `generateMetadata`.
+- [ ] `src/components/case-study/{header,deliverables,outcome,ending,next-project}.tsx`; route `src/app/work/[slug]/page.tsx` with `generateMetadata`.
 - [ ] Playwright: each slug returns 200; `/nope` returns 404.
 - [ ] Previews for all three at 1440/390.
 - [ ] Commit: `feat: case studies`.

@@ -17,7 +17,7 @@
 - **Layout:** desktop layout ≥ 1024 px (`lg:`), phone layout below; phone gutter 20 px, tap targets ≥ 44 px, body ≥ 16 px.
 - **Folders:** `src/app/` routes · `src/components/site/` (shell) · `src/components/home/` · `src/components/case-study/` · `src/components/contact/` · `src/components/legal/` · `src/components/ui/` (shadcn) · `src/content/` (typed data) · `src/lib/` (helpers) · `public/images/` (Figma exports) · `tests/` (Vitest), `e2e/` (Playwright).
 - **Content model** (`src/content/types.ts`): `CaseStudy { slug; name; label; industry; summary; scene: Scene; deliverables: {title; body}[]; outcome: {delivered; forBusiness; forVisitors}; services: ServiceId[]; images: Img[] }`, `Scene { bg: string; laptop: Img; phone?: Img }`, `Img { src; alt; width; height }`, `LegalPage { slug; title; updated; sections: {heading; body: string[]}[] }`.
-- **Routes:** `/`, `/<case-study slug>` ×3 (slugs from the Sitemap page; Landon is `/landon`), `/contact`, `/privacy`, `/how-i-work`, `/terms`, 404.
+- **Routes:** `/`, `/work/landon-co`, `/work/om-jewellers`, `/work/octoreal` (from the Sitemap page; route `src/app/work/[slug]`), `/contact`, `/privacy`, `/how-i-work`, `/terms`, 404.
 - **Git:** commit per task on a `dev-build` branch; no attribution lines; plans are tracked.
 - **Verification habit:** after each page, save 1440 and 390 screenshots to `.claude/previews/build/` and compare side by side with the Figma frame export.
 
@@ -34,7 +34,7 @@
 | # | Phase | Summary | Status |
 |---|---|---|---|
 | 01 | [Foundation](01-foundation.md) | Upgrade every package, strip the old site, set tokens, fonts, Prettier, Vitest and Playwright. | done |
-| 02 | [Assets](02-assets.md) | Export images, scenes, textures and logos from Figma/brand kit into `public/`. | not started |
+| 02 | [Assets](02-assets.md) | Export images, scenes, textures and logos from Figma/brand kit into `public/`. | done |
 | 03 | [Site shell](03-site-shell.md) | Top bar, phone menu, footer D, buttons and the shared page frame. | not started |
 | 04 | [Homepage](04-homepage.md) | Hero, work rows, services, process, about, contact section. | not started |
 | 05 | [Contact form](05-contact-form.md) | Form, validation, Formspree sending, /contact states including Sent and the ring. | not started |
