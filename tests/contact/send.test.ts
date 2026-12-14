@@ -4,6 +4,7 @@ import type { EnquiryInput } from "@/lib/contact/schema";
 const values: EnquiryInput = {
   name: "Riya Sample",
   email: "riya@example.com",
+  country: "IN",
   phone: "98765 43210",
   company: "Sample Studio",
   fit: "Studio",
@@ -59,6 +60,19 @@ describe("sendEnquiry", () => {
     expect(body.phone).toBe("+91 98765 43210");
     expect(body.services).toBe("Custom tool");
     expect(body._replyto).toBe("riya@example.com");
+  });
+
+  it("sends the number with the chosen country's code", async () => {
+    const fetchImpl = vi.fn(() => res(200));
+    await sendEnquiry(
+      { ...values, country: "GB", phone: "7700 900123" },
+      { endpoint: "https://formspree.io/f/abc123", fetchImpl },
+    );
+    const [, init] = fetchImpl.mock.calls[0] as unknown as [
+      string,
+      RequestInit,
+    ];
+    expect(JSON.parse(init.body as string).phone).toBe("+44 7700 900123");
   });
 
   it("reports a rejection when Formspree refuses", async () => {

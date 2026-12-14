@@ -48,7 +48,7 @@ export function PhoneMenu() {
                 />
               </svg>
             </Dialog.Close>
-            <Logo />
+            <Logo onNavigate={() => setOpen(false)} />
           </div>
           <nav aria-label="Menu" className="mt-6">
             <ul className="border-t border-rule">

@@ -7,6 +7,7 @@ import {
 const valid: EnquiryInput = {
   name: "Riya Sample",
   email: "riya@example.com",
+  country: "IN",
   phone: "",
   company: "Sample Studio Architects",
   fit: "Studio",

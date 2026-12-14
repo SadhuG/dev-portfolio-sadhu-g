@@ -20,7 +20,7 @@ for (const [path, width] of [
         const el = document.activeElement as HTMLElement | null;
         if (!el || el === document.body) return null;
         const s = getComputedStyle(el);
-        // The phone field draws its ring on the +91 box around it.
+        // The phone number draws its ring on the box around it.
         const isPhone = el.getAttribute("type") === "tel";
         const wrap = isPhone
           ? getComputedStyle(el.parentElement!)

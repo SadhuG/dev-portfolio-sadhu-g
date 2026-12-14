@@ -8,6 +8,7 @@ import {
   CONTACT_FORM_ID,
   RING_EVENT,
 } from "@/components/site/start-project-link";
+import { CountryPicker } from "@/components/contact/country-picker";
 import { contactCopy } from "@/content/contact";
 import { email } from "@/content/site";
 import {
@@ -165,11 +166,15 @@ export function ContactForm({ onSent, send = sendEnquiry }: Props) {
           </label>
           <div
             className={cn(
-              "flex h-[52px] items-center gap-3 rounded-sm border border-[#cdd2d8] bg-white px-4 focus-within:border-cobalt focus-within:ring-1 focus-within:ring-cobalt",
+              "flex h-[52px] items-center gap-3 rounded-sm border border-[#cdd2d8] bg-white px-4 has-[input:focus]:border-cobalt has-[input:focus]:ring-1 has-[input:focus]:ring-cobalt",
               errors.phone && "border-destructive",
             )}
           >
-            <span className="text-body text-ink">+91</span>
+            <CountryPicker
+              value={values.country}
+              onChange={(c) => set("country", c)}
+              onPicked={() => document.getElementById(`${id}-phone`)?.focus()}
+            />
             <span aria-hidden className="h-5 w-px bg-[#cdd2d8]" />
             <input
               id={`${id}-phone`}

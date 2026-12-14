@@ -1,3 +1,5 @@
+import { defaultCountry, type CountryCode } from "./countries";
+
 export const fitOptions = ["Studio", "Agency", "Other"] as const;
 export const serviceOptions = [
   "Website or landing page",
@@ -12,7 +14,9 @@ export type ServiceOption = (typeof serviceOptions)[number];
 export type EnquiryInput = {
   name: string;
   email: string;
-  /** Without the +91 prefix, which the form shows as fixed text. */
+  /** Picked in the dropdown beside the number; its dialling code is added when sending. */
+  country: CountryCode;
+  /** The number without the country code. */
   phone: string;
   company: string;
   fit: Fit | "";
@@ -25,6 +29,7 @@ export type EnquiryErrors = Partial<Record<keyof EnquiryInput, string>>;
 export const emptyEnquiry: EnquiryInput = {
   name: "",
   email: "",
+  country: defaultCountry,
   phone: "",
   company: "",
   fit: "",

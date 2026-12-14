@@ -48,8 +48,7 @@ describe("ContactForm", () => {
     expect(send).toHaveBeenCalledTimes(1);
     expect(screen.getByRole("button", { name: "Sending…" })).toBeDisabled();
     resolve({ ok: true });
-    await screen.findByRole("button");
-    expect(onSent).toHaveBeenCalledTimes(1);
+    await vi.waitFor(() => expect(onSent).toHaveBeenCalledTimes(1));
   });
 
   it("shows the email fallback when sending fails", async () => {
@@ -66,6 +65,45 @@ describe("ContactForm", () => {
     expect(
       screen.getByRole("link", { name: "hello@sadhug.in" }),
     ).toHaveAttribute("href", "mailto:hello@sadhug.in");
+  });
+});
+
+describe("country code", () => {
+  it("starts on India and sends the code the visitor picks", async () => {
+    const user = userEvent.setup();
+    const send = vi.fn(() => Promise.resolve({ ok: true as const }));
+    render(<ContactForm onSent={() => {}} send={send} />);
+    const trigger = screen.getByRole("button", {
+      name: "Country code: India +91",
+    });
+    await user.click(trigger);
+    await user.type(
+      screen.getByPlaceholderText("Search country or code"),
+      "united king",
+    );
+    await user.click(screen.getByRole("option", { name: /United Kingdom/ }));
+    expect(
+      screen.getByRole("button", { name: "Country code: United Kingdom +44" }),
+    ).toBeInTheDocument();
+    await user.type(screen.getByLabelText(/Your phone/), "7700 900123");
+    await fillValid(user);
+    await user.click(screen.getByRole("button", { name: "Send it over" }));
+    expect(send).toHaveBeenCalledWith(
+      expect.objectContaining({ country: "GB", phone: "7700 900123" }),
+    );
+  });
+
+  it("finds a country by its dialling code", async () => {
+    const user = userEvent.setup();
+    render(<ContactForm onSent={() => {}} send={vi.fn()} />);
+    await user.click(screen.getByRole("button", { name: /Country code/ }));
+    await user.type(
+      screen.getByPlaceholderText("Search country or code"),
+      "+971",
+    );
+    expect(
+      screen.getByRole("option", { name: /United Arab Emirates/ }),
+    ).toBeInTheDocument();
   });
 });
 

@@ -10,6 +10,8 @@ Shown under a field when it's missing or wrong, and while sending.
 
 | When | Text |
 |---|---|
+| Country-code search box (placeholder) | Search country or code |
+| Country search finds nothing | No country matches that. |
 | Name empty | Please add your name. |
 | Email empty | Please add an email I can reply to. |
 | Email incomplete | That email doesn’t look complete. Check it for a typo. |
@@ -43,7 +45,7 @@ Read aloud in place of each picture. 39 in all; the full list is in the HTML pag
 
 ## 4. Labels only screen readers hear: components
 
-Skip to content · Open menu · Close menu · Menu · Main · Footer · SadhuG, home · Project enquiry · An example weekly update · “: Landon & Co” after each “Read the case study”.
+Skip to content · Country code: India +91 (the code button; updates with the pick) · Choose a country code · Open menu · Close menu · Menu · Main · Footer · SadhuG, home · Project enquiry · An example weekly update · “: Landon & Co” after each “Read the case study”.
 
 ## 5. Decisions to confirm
 

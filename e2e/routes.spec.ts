@@ -70,3 +70,36 @@ test("phone menu closes when the visitor goes Back", async ({ page }) => {
   await expect(page).toHaveURL(/\/$/);
   await expect(page.getByRole("dialog")).toHaveCount(0);
 });
+
+test("the logo scrolls back to the top on the homepage", async ({ page }) => {
+  await page.goto("/#process");
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(500);
+  await page
+    .locator("header")
+    .getByRole("link", { name: "SadhuG, home" })
+    .click();
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
+  await expect(page).toHaveURL(/\/$/);
+
+  // Same from the phone menu, which closes on the way.
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => scrollTo({ top: 2000, behavior: "instant" }));
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await page
+    .getByRole("dialog", { name: "Menu" })
+    .getByRole("link", { name: "SadhuG, home" })
+    .click();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
+});
+
+test("the country code can be changed and searched", async ({ page }) => {
+  await page.goto("/contact");
+  await page.getByRole("button", { name: "Country code: India +91" }).click();
+  await page.keyboard.type("+44");
+  await page.keyboard.press("Enter");
+  await expect(
+    page.getByRole("button", { name: "Country code: United Kingdom +44" }),
+  ).toBeVisible();
+  await expect(page.locator('input[type="tel"]')).toBeFocused();
+});

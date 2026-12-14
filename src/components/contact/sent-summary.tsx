@@ -1,5 +1,6 @@
 import { sentCopy } from "@/content/contact";
 import { email } from "@/content/site";
+import { fullPhone } from "@/lib/contact/countries";
 import type { EnquiryInput } from "@/lib/contact/schema";
 
 /** The white "What you sent" card shown after sending. */
@@ -9,7 +10,10 @@ export function SentSummary({ values }: { values: EnquiryInput }) {
     [l.name, values.name],
     [l.email, values.email],
     ...(values.phone.trim()
-      ? ([[l.phone, `+91 ${values.phone.trim()}`]] as [string, string][])
+      ? ([[l.phone, fullPhone(values.country, values.phone)]] as [
+          string,
+          string,
+        ][])
       : []),
     [l.company, values.company],
     [l.fit, values.fit],

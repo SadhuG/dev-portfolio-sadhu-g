@@ -1,3 +1,4 @@
+import { fullPhone } from "./countries";
 import type { EnquiryInput } from "./schema";
 
 // The one place that knows where enquiries go. Swap this file to change provider.
@@ -37,7 +38,7 @@ export async function sendEnquiry(
   const body = {
     name: values.name.trim(),
     email: values.email.trim(),
-    phone: values.phone.trim() ? `+91 ${values.phone.trim()}` : "",
+    phone: fullPhone(values.country, values.phone),
     company: values.company.trim(),
     fit: values.fit,
     services: values.services.join(", "),
