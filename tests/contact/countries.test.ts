@@ -32,4 +32,8 @@ describe("fullPhone", () => {
     expect(fullPhone("IN", " 98765 43210 ")).toBe("+91 98765 43210");
     expect(fullPhone("US", "")).toBe("");
   });
+
+  it("keeps a number pasted with its own code instead of doubling it", () => {
+    expect(fullPhone("GB", "+44 7700 900123")).toBe("+44 7700 900123");
+  });
 });

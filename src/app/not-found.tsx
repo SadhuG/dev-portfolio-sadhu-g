@@ -16,11 +16,13 @@ const links = [
 
 export default function NotFound() {
   return (
-    <main className="wrap pt-12 pb-[122px] lg:grid lg:grid-cols-[544px_544px] lg:justify-between lg:pt-[183px] lg:pb-[183px]">
+    <main className="wrap pt-12 pb-[122px] lg:grid lg:grid-cols-[minmax(0,544px)_minmax(0,544px)] lg:justify-between lg:gap-10 lg:pt-[183px] lg:pb-[183px]">
       {/* "404" with its halftone print shadow (the About texture), offset down and right. */}
       <div
         aria-hidden
-        className="relative h-[160px] w-[314px] lg:mt-[92px] lg:-ml-2 lg:h-[286px] lg:w-[560px]"
+        // Shrunk (zoom keeps the number and its shadow together) on very
+        // narrow phones and on desktops under 1232 px, where it can't fit full size.
+        className="relative h-[160px] w-[314px] max-[359px]:[zoom:0.85] lg:mt-[92px] lg:-ml-2 lg:h-[286px] lg:w-[560px] lg:max-[1231px]:[zoom:0.8]"
       >
         <Image
           src="/images/404/shadow-desktop.webp"

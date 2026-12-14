@@ -47,6 +47,13 @@ describe("validateEnquiry", () => {
     ).toEqual({ ok: true });
   });
 
+  it("counts digits, not separators, in a phone number", () => {
+    for (const bad of ["------", "12 34", "+44 1234 5678 9012 345"])
+      expect(validateEnquiry({ ...valid, phone: bad }).ok).toBe(false);
+    for (const good of ["98765 43210", "+44 7700 900123", "(020) 7946-0958"])
+      expect(validateEnquiry({ ...valid, phone: good }).ok).toBe(true);
+  });
+
   it("rejects a phone number with letters", () => {
     const result = validateEnquiry({ ...valid, phone: "98765abc" });
     expect(result.ok).toBe(false);

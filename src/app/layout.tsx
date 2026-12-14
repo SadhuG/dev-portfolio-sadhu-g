@@ -4,10 +4,11 @@ import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
 import { Footer } from "@/components/site/footer";
 import { TopBar } from "@/components/site/top-bar";
+import { siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sadhug.in"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "SadhuG: websites designed and built by Sudhansh Singh",
     template: "%s · SadhuG",

@@ -1,7 +1,8 @@
+import { siteUrl } from "@/lib/seo";
 import type { MetadataRoute } from "next";
 import { caseStudies } from "@/content/case-studies";
 
-const base = "https://sadhug.in";
+const base = siteUrl;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

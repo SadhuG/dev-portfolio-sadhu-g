@@ -69,6 +69,7 @@ export function CountryPicker({ value, onChange, onPicked }: Props) {
       </Popover.Trigger>
       <Popover.Portal>
         <Popover.Content
+          aria-label="Choose a country code"
           align="start"
           sideOffset={14}
           collisionPadding={20}

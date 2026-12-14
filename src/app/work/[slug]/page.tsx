@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { CaseStudyPage } from "@/components/case-study/case-study-page";
 import { caseStudies, getCaseStudy } from "@/content/case-studies";
@@ -19,8 +20,7 @@ export async function generateMetadata({
   return {
     title: `${study.name} case study`,
     description: study.metaDescription,
-    alternates: { canonical: `/work/${study.slug}` },
-    openGraph: { images: [study.main.desktop] },
+    ...pageMeta(`/work/${study.slug}`, [study.main.desktop]),
   };
 }
 

@@ -34,7 +34,7 @@ for (const path of ["/work/nope", "/some/old/link"]) {
 for (const width of [320, 390, 768, 1024, 1440]) {
   test(`no sideways scroll at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
-    for (const [path] of pages) {
+    for (const path of [...pages.map(([p]) => p), "/some/old/link"]) {
       await page.goto(path);
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth - window.innerWidth,

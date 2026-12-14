@@ -39,8 +39,12 @@ export function ResponsiveImage({
   } = getImageProps({ ...common, src: phone, ...imageSizes[phone] });
   return (
     <picture>
-      <source media="(min-width: 1024px)" srcSet={desktopSet} />
-      <source srcSet={phoneSet} />
+      <source
+        media="(min-width: 1024px)"
+        srcSet={desktopSet}
+        sizes={common.sizes}
+      />
+      <source srcSet={phoneSet} sizes={common.sizes} />
       {/* The width/height attributes come from the phone file, so reserve each crop's own shape
           per breakpoint; otherwise desktop reserves the phone shape and jumps when a lazy image loads. */}
       <img

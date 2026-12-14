@@ -22,10 +22,15 @@ export function findCountry(iso: string): Country {
   return byIso.get(iso as CountryCode) ?? byIso.get(defaultCountry)!;
 }
 
-/** "+44 7700 900123", or "" when no number was given. */
+/**
+ * "+44 7700 900123", or "" when no number was given. A number typed or pasted
+ * with its own "+code" is kept as it is, so the code is never doubled.
+ */
 export function fullPhone(country: string, phone: string): string {
   const number = phone.trim();
-  return number ? `+${findCountry(country).dial} ${number}` : "";
+  if (!number) return "";
+  if (number.startsWith("+")) return number;
+  return `+${findCountry(country).dial} ${number}`;
 }
 
 /**
