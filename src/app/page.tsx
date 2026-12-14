@@ -1,28 +1,23 @@
-import About from "@/components/about";
-import Contact from "@/components/contact";
-import Footer from "@/components/footer";
-import Hero from "@/components/hero";
-import Mission from "@/components/mission";
-import Navbar from "@/components/navbar";
-import Projects from "@/components/projects";
-import React from "react";
+import { ContactSection } from "@/components/contact/contact-section";
+import { About } from "@/components/home/about";
+import { Hero } from "@/components/home/hero";
+import { Process } from "@/components/home/process";
+import { Services } from "@/components/home/services";
+import { Work } from "@/components/home/work";
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-const home = () => {
+export const metadata: Metadata = pageMeta("/");
+
+export default function Home() {
   return (
-    <div className="mx-auto max-w-[1536px]">
-      <header className="relative h-dvh w-full">
-        <Navbar />
-        <div className="h-[calc(100vh-72px)]">
-          <Hero />
-        </div>
-      </header>
-      <Mission />
-      <Projects />
+    <main>
+      <Hero />
+      <Work />
+      <Services />
+      <Process />
       <About />
-      <Contact />
-      <Footer />
-    </div>
+      <ContactSection />
+    </main>
   );
-};
-
-export default home;
+}

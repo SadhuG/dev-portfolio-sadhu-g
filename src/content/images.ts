@@ -1,0 +1,108 @@
+// Generated from the Figma exports in public/images (2x). Pixel sizes, not display sizes.
+export const imageSizes = {
+  "/images/404/shadow-desktop.webp": { width: 1088, height: 540 },
+  "/images/404/shadow-phone.webp": { width: 610, height: 302 },
+  "/images/home/about-halftone-desktop.webp": { width: 896, height: 1040 },
+  "/images/home/about-halftone-phone.webp": { width: 700, height: 813 },
+  "/images/home/hero-landon-desktop.webp": { width: 1392, height: 1040 },
+  "/images/home/hero-landon-phone.webp": { width: 700, height: 523 },
+  "/images/home/hero-octoreal-desktop.webp": { width: 864, height: 1040 },
+  "/images/home/hero-octoreal-phone.webp": { width: 700, height: 843 },
+  "/images/home/process-build-desktop.webp": { width: 528, height: 440 },
+  "/images/home/process-build-phone.webp": { width: 700, height: 440 },
+  "/images/home/process-design-desktop.webp": { width: 528, height: 440 },
+  "/images/home/process-design-phone.webp": { width: 700, height: 440 },
+  "/images/home/process-launch-desktop.webp": { width: 528, height: 440 },
+  "/images/home/process-launch-phone.webp": { width: 700, height: 440 },
+  "/images/home/process-plan-desktop.webp": { width: 528, height: 440 },
+  "/images/home/process-plan-phone.webp": { width: 700, height: 440 },
+  "/images/home/service-brand-desktop.webp": { width: 736, height: 680 },
+  "/images/home/service-brand-phone.webp": { width: 700, height: 647 },
+  "/images/home/service-tools-desktop.webp": { width: 736, height: 680 },
+  "/images/home/service-tools-phone.webp": { width: 700, height: 647 },
+  "/images/home/service-websites-desktop.webp": { width: 736, height: 680 },
+  "/images/home/service-websites-phone.webp": { width: 700, height: 647 },
+  "/images/home/work-landon-desktop.webp": { width: 1520, height: 1120 },
+  "/images/home/work-landon-phone.webp": { width: 700, height: 628 },
+  "/images/home/work-octoreal-desktop.webp": { width: 1520, height: 1120 },
+  "/images/home/work-octoreal-phone.webp": { width: 700, height: 628 },
+  "/images/home/work-om-desktop.webp": { width: 1520, height: 1120 },
+  "/images/home/work-om-phone.webp": { width: 700, height: 628 },
+  "/images/work/landon-co/did-1-desktop.webp": { width: 736, height: 520 },
+  "/images/work/landon-co/did-1-phone.webp": { width: 700, height: 495 },
+  "/images/work/landon-co/did-2-desktop.webp": { width: 736, height: 520 },
+  "/images/work/landon-co/did-2-phone.webp": { width: 700, height: 495 },
+  "/images/work/landon-co/did-3-desktop.webp": { width: 736, height: 520 },
+  "/images/work/landon-co/did-3-phone.webp": { width: 700, height: 495 },
+  "/images/work/landon-co/main-desktop.webp": { width: 2304, height: 1296 },
+  "/images/work/landon-co/main-phone.webp": { width: 700, height: 504 },
+  "/images/work/landon-co/next-desktop.webp": { width: 2304, height: 1440 },
+  "/images/work/landon-co/next-phone.webp": { width: 700, height: 605 },
+  "/images/work/landon-co/screen-1-desktop.webp": { width: 1504, height: 960 },
+  "/images/work/landon-co/screen-1-phone.webp": { width: 700, height: 608 },
+  "/images/work/landon-co/screen-2-desktop.webp": { width: 736, height: 960 },
+  "/images/work/landon-co/screen-2-phone.webp": { width: 700, height: 914 },
+  "/images/work/landon-co/screen-3-desktop.webp": { width: 2304, height: 880 },
+  "/images/work/landon-co/screen-3-phone.webp": { width: 700, height: 900 },
+  "/images/work/octoreal/did-1-desktop.webp": { width: 736, height: 520 },
+  "/images/work/octoreal/did-1-phone.webp": { width: 700, height: 495 },
+  "/images/work/octoreal/did-2-desktop.webp": { width: 736, height: 520 },
+  "/images/work/octoreal/did-2-phone.webp": { width: 700, height: 495 },
+  "/images/work/octoreal/did-3-desktop.webp": { width: 736, height: 520 },
+  "/images/work/octoreal/did-3-phone.webp": { width: 700, height: 495 },
+  "/images/work/octoreal/main-desktop.webp": { width: 2304, height: 1296 },
+  "/images/work/octoreal/main-phone.webp": { width: 700, height: 504 },
+  "/images/work/octoreal/next-desktop.webp": { width: 2304, height: 1440 },
+  "/images/work/octoreal/next-phone.webp": { width: 700, height: 605 },
+  "/images/work/octoreal/screen-1-desktop.webp": { width: 1504, height: 960 },
+  "/images/work/octoreal/screen-1-phone.webp": { width: 700, height: 580 },
+  "/images/work/octoreal/screen-2-desktop.webp": { width: 736, height: 960 },
+  "/images/work/octoreal/screen-2-phone.webp": { width: 700, height: 914 },
+  "/images/work/octoreal/screen-3-desktop.webp": { width: 1504, height: 960 },
+  "/images/work/octoreal/screen-3-phone.webp": { width: 700, height: 512 },
+  "/images/work/octoreal/screen-4-desktop.webp": { width: 736, height: 960 },
+  "/images/work/octoreal/screen-4-phone.webp": { width: 700, height: 914 },
+  "/images/work/om-jewellers/did-1-desktop.webp": { width: 736, height: 520 },
+  "/images/work/om-jewellers/did-1-phone.webp": { width: 700, height: 495 },
+  "/images/work/om-jewellers/did-2-desktop.webp": { width: 736, height: 520 },
+  "/images/work/om-jewellers/did-2-phone.webp": { width: 700, height: 495 },
+  "/images/work/om-jewellers/did-3-desktop.webp": { width: 736, height: 520 },
+  "/images/work/om-jewellers/did-3-phone.webp": { width: 700, height: 495 },
+  "/images/work/om-jewellers/main-desktop.webp": { width: 2304, height: 1296 },
+  "/images/work/om-jewellers/main-phone.webp": { width: 700, height: 504 },
+  "/images/work/om-jewellers/next-desktop.webp": { width: 2304, height: 1440 },
+  "/images/work/om-jewellers/next-phone.webp": { width: 700, height: 605 },
+  "/images/work/om-jewellers/screen-1-desktop.webp": {
+    width: 1504,
+    height: 960,
+  },
+  "/images/work/om-jewellers/screen-1-phone.webp": { width: 700, height: 654 },
+  "/images/work/om-jewellers/screen-2-desktop.webp": {
+    width: 736,
+    height: 960,
+  },
+  "/images/work/om-jewellers/screen-2-phone.webp": { width: 700, height: 914 },
+  "/images/work/om-jewellers/screen-3-desktop.webp": {
+    width: 1504,
+    height: 960,
+  },
+  "/images/work/om-jewellers/screen-3-phone.webp": { width: 700, height: 614 },
+  "/images/work/om-jewellers/screen-4-desktop.webp": {
+    width: 736,
+    height: 960,
+  },
+  "/images/work/om-jewellers/screen-4-phone.webp": { width: 700, height: 914 },
+} as const;
+
+export type ImagePath = keyof typeof imageSizes;
+
+export type Img = {
+  src: ImagePath;
+  alt: string;
+  width: number;
+  height: number;
+};
+
+export function img(src: ImagePath, alt: string): Img {
+  return { src, alt, ...imageSizes[src] };
+}

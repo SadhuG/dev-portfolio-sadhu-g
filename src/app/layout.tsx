@@ -1,64 +1,50 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
-import { Outfit } from "next/font/google";
-import localFont from "next/font/local";
+import { GeistMono } from "geist/font/mono";
+import { GeistSans } from "geist/font/sans";
+import { Footer } from "@/components/site/footer";
+import { TopBar } from "@/components/site/top-bar";
+import { siteUrl } from "@/lib/seo";
 import "./globals.css";
 
-const outfitSans = Outfit({
-  variable: "--font-main-sans",
-  subsets: ["latin"],
-});
-
-const nyghtSerif = localFont({
-  src: [
-    {
-      path: "../../public/font/NyghtSerif-Medium.woff2",
-      weight: "500",
-      style: "medium",
-    },
-    {
-      path: "../../public/font/NyghtSerif-Medium.woff",
-      weight: "500",
-      style: "medium",
-    },
-  ],
-  display: "swap",
-  variable: "--font-nyght-serif",
-});
-
 export const metadata: Metadata = {
-  title: "SadhuG - Frontend Developer Portfolio",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "SadhuG: websites designed and built by Sudhansh Singh",
+    template: "%s · SadhuG",
+  },
   description:
-    "Portfolio of Sudhansh Singh, a frontend developer specializing in creating accessible and user-friendly web experiences",
-  applicationName: "SadhuG Portfolio",
+    "I design and build websites, landing pages and custom tools for studios, agencies and small businesses, so the right clients find you, trust what they see and get in touch.",
+  applicationName: "SadhuG",
   authors: [{ name: "Sudhansh Singh" }],
   creator: "Sudhansh Singh",
-  icons: {
-    icon: "/favicon.ico",
-  },
+  openGraph: { type: "website", siteName: "SadhuG", locale: "en_IN" },
+  twitter: { card: "summary_large_image", creator: "@iamsudhug" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 5,
-  themeColor: "#000000",
+  themeColor: "#f3f5f7",
+  colorScheme: "light",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <head>
-        <meta name="theme-color" content="#000000" />
-        <meta name="color-scheme" content="dark light" />
-      </head>
-      <body
-        className={`${outfitSans.variable} ${nyghtSerif.variable} font-main antialiased`}
-      >
-        {children}
+    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+      <body>
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-sm focus:bg-white focus:px-4 focus:py-2"
+        >
+          Skip to content
+        </a>
+        <TopBar />
+        <div id="main">{children}</div>
+        <Footer />
+        <Analytics />
       </body>
     </html>
   );

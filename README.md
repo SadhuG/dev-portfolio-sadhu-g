@@ -1,54 +1,53 @@
-# Sadhu G - Frontend Developer Portfolio
+# sadhug.in
 
-Welcome to my portfolio! I'm Sudhansh a frontend developer passionate about creating beautiful, accessible, and high-performance web experiences. I specialize in turning complex ideas into clean, user-friendly interfaces.
+The website of Sudhansh Singh (SadhuG): websites, landing pages and custom tools for studios and agencies. Built from the Figma file "SadhuG: Dev Portfolio" (Design page).
 
-## 🎯 What I Deliver
+**Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · shadcn (restyled) · Formspree for the contact form · Vercel Analytics (cookieless).
 
-- **User-Centric Design**: Creating experiences that users love and remember
-- **Performance-First**: Building blazing-fast websites that load instantly
-- **Accessibility**: Ensuring websites are usable by everyone
-- **Modern Tech Stack**: Leveraging cutting-edge technologies for the best results
+## Run it
 
-## 💻 Technical Expertise
+Needs Node 22+ and pnpm 12 (`corepack enable` sets pnpm up from `package.json`). npm and yarn installs are refused on purpose.
 
-- **Frontend Development**: React.js, Next.js, TypeScript
-- **UI/UX Design**: Responsive layouts, modern design patterns
-- **Performance**: SEO optimization, Core Web Vitals
-- **Tools**: Figma, Framer, Webflow
+```sh
+pnpm install
+cp .env.example .env.local   # then fill in the Formspree values
+pnpm dev                     # http://localhost:3000
+```
 
-## 🚀 Recent Projects
+| Command                     | What it does                                                               |
+| --------------------------- | -------------------------------------------------------------------------- |
+| `pnpm dev`                  | Local site with live reload                                                |
+| `pnpm build` / `pnpm start` | Production build, then serve it                                            |
+| `pnpm lint`                 | ESLint                                                                     |
+| `pnpm format`               | Prettier, with Tailwind class sorting                                      |
+| `pnpm test`                 | Unit and component tests (Vitest)                                          |
+| `pnpm test:e2e`             | Browser tests on the production build (Playwright; run `pnpm build` first) |
 
-My portfolio showcases a selection of projects that demonstrate my ability to:
+## Contact form
 
-- Create engaging user interfaces
-- Build scalable web applications
-- Implement responsive designs
-- Optimize for performance
+Enquiries go to Formspree. The form is defined in `formspree.json` (form key `contact`, field rules, email notification) and deployed with the Formspree CLI:
 
-## 🌟 Why Work With Me
+```sh
+npx @formspree/cli deploy -k <deploy key>   # never commit the key
+```
 
-- **Focus on Quality**: Attention to detail in every pixel
-- **Modern Solutions**: Up-to-date with latest web technologies
-- **Communication**: Clear and consistent project updates
-- **Timely Delivery**: Strong project management skills
+The site needs these public values, in `.env.local` locally and in the Vercel project settings for production:
 
-## 📫 Get in Touch
+| Variable                           | Value                        |
+| ---------------------------------- | ---------------------------- |
+| `NEXT_PUBLIC_FORMSPREE_PROJECT_ID` | The Formspree CLI project id |
+| `NEXT_PUBLIC_FORMSPREE_FORM_KEY`   | `contact`                    |
 
-Looking for a frontend developer who can bring your vision to life? Let's connect!
+Without them the form still works as a page, but sending shows the email fallback instead.
 
-- Portfolio: [sadhug.in](https://sadhug.in)
-- Email: hello@sadhug.in
-- LinkedIn: [Sudhansh](https://www.linkedin.com/in/sudhu-g/)
-- GitHub: [SadhuG](https://github.com/SadhuG)
+`FORMSPREE_NOTIFY_EMAIL` (in `.env`, read only by `formspree deploy`) is where enquiry emails go.
 
----
+## Where things live
 
-## Tech Stack
-
-Built with:
-
-- [Next.js](https://nextjs.org) - React framework for production
-- TypeScript - For type safety
-- Tailwind CSS - For styling
-- Framer Motion - For animations
-- Shadcn/ui - For UI components
+| Path               | Contents                                                                                                           |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `src/content/`     | All copy, word for word from Figma: home, contact, legal, one file per case study                                  |
+| `src/components/`  | `site/` shell (top bar, phone menu, footer), `home/`, `contact/`, `case-study/`, `legal/`, `ui/` (restyled shadcn) |
+| `src/lib/contact/` | Form validation and the one module that sends enquiries (swap it to change provider)                               |
+| `public/images/`   | Figma exports at 2×, a `-desktop` and a `-phone` crop of each                                                      |
+| `docs/plan/`       | The build plan, phase by phase, and the copy review                                                                |
