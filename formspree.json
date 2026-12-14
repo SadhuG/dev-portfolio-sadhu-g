@@ -1,0 +1,16 @@
+{
+  "forms": {
+    "contact": {
+      "name": "sadhug.in enquiries",
+      "fields": {
+        "name": { "type": "text", "required": true },
+        "email": { "type": "email", "required": true },
+        "company": { "type": "text", "required": true },
+        "fit": { "type": "text", "required": true },
+        "services": { "type": "text", "required": true },
+        "message": { "type": "text", "required": true }
+      },
+      "actions": [{ "type": "email", "to": "$FORMSPREE_NOTIFY_EMAIL" }]
+    }
+  }
+}
