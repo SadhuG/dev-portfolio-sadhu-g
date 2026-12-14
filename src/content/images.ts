@@ -72,19 +72,36 @@ export const imageSizes = {
   "/images/work/om-jewellers/main-phone.webp": { width: 700, height: 504 },
   "/images/work/om-jewellers/next-desktop.webp": { width: 2304, height: 1440 },
   "/images/work/om-jewellers/next-phone.webp": { width: 700, height: 605 },
-  "/images/work/om-jewellers/screen-1-desktop.webp": { width: 1504, height: 960 },
+  "/images/work/om-jewellers/screen-1-desktop.webp": {
+    width: 1504,
+    height: 960,
+  },
   "/images/work/om-jewellers/screen-1-phone.webp": { width: 700, height: 654 },
-  "/images/work/om-jewellers/screen-2-desktop.webp": { width: 736, height: 960 },
+  "/images/work/om-jewellers/screen-2-desktop.webp": {
+    width: 736,
+    height: 960,
+  },
   "/images/work/om-jewellers/screen-2-phone.webp": { width: 700, height: 914 },
-  "/images/work/om-jewellers/screen-3-desktop.webp": { width: 1504, height: 960 },
+  "/images/work/om-jewellers/screen-3-desktop.webp": {
+    width: 1504,
+    height: 960,
+  },
   "/images/work/om-jewellers/screen-3-phone.webp": { width: 700, height: 614 },
-  "/images/work/om-jewellers/screen-4-desktop.webp": { width: 736, height: 960 },
+  "/images/work/om-jewellers/screen-4-desktop.webp": {
+    width: 736,
+    height: 960,
+  },
   "/images/work/om-jewellers/screen-4-phone.webp": { width: 700, height: 914 },
 } as const;
 
 export type ImagePath = keyof typeof imageSizes;
 
-export type Img = { src: ImagePath; alt: string; width: number; height: number };
+export type Img = {
+  src: ImagePath;
+  alt: string;
+  width: number;
+  height: number;
+};
 
 export function img(src: ImagePath, alt: string): Img {
   return { src, alt, ...imageSizes[src] };
