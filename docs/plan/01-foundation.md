@@ -15,16 +15,16 @@
 
 ## Tasks
 
-- [ ] Create branch `dev-build` from `main`.
-- [ ] Upgrade packages; run `pnpm dlx @next/codemod@latest upgrade latest` if it helps; fix breaking changes.
-- [ ] Delete old components/assets/fonts; replace `src/app/page.tsx` with an empty `<main>`.
-- [ ] Rewrite `globals.css`: `@import "tailwindcss"`, `@theme` tokens from the overview, base `body { background: var(--color-vellum); color: var(--color-ink) }`, shadcn variables mapped onto the tokens (`--background` = vellum, `--primary` = cobalt, `--ring` = cobalt, `--radius` from Figma). Delete the `dark` variant.
-- [ ] Read type scale, radii, section paddings and content width from Homepage / Desktop D and phone frames; add them as `@theme` tokens (`--text-display`, `--text-h2` …, `--radius-card`, etc.).
-- [ ] `layout.tsx`: Geist + Geist Mono via the `geist` package, `lang="en"`, `color-scheme: light`, theme colour `#F3F5F7`, base metadata (`metadataBase: https://sadhug.in`).
-- [ ] Vitest + `@testing-library/react` + jsdom, `tests/smoke.test.tsx` renders `<Home/>` without throwing. Scripts: `test`, `test:e2e`.
-- [ ] Playwright with a `webServer` on `pnpm dev`; `e2e/smoke.spec.ts` asserts `/` returns 200 and the body background is `rgb(243, 245, 247)`.
-- [ ] Prettier config; run `pnpm format`.
-- [ ] Commit: `chore: upgrade to Next 16 and reset to SadhuG foundation`.
+- [x] Create branch `dev-build` from `main`.
+- [x] Upgrade packages; run `pnpm dlx @next/codemod@latest upgrade latest` if it helps; fix breaking changes.
+- [x] Delete old components/assets/fonts; replace `src/app/page.tsx` with an empty `<main>`.
+- [x] Rewrite `globals.css`: `@import "tailwindcss"`, `@theme` tokens from the overview, base `body { background: var(--color-vellum); color: var(--color-ink) }`, shadcn variables mapped onto the tokens (`--background` = vellum, `--primary` = cobalt, `--ring` = cobalt, `--radius` from Figma). Delete the `dark` variant.
+- [x] Read type scale, radii, section paddings and content width from Homepage / Desktop D and phone frames; add them as `@theme` tokens (`--text-display`, `--text-h2` …, `--radius-card`, etc.).
+- [x] `layout.tsx`: Geist + Geist Mono via the `geist` package, `lang="en"`, `color-scheme: light`, theme colour `#F3F5F7`, base metadata (`metadataBase: https://sadhug.in`).
+- [x] Vitest + `@testing-library/react` + jsdom, `tests/smoke.test.tsx` renders `<Home/>` without throwing. Scripts: `test`, `test:e2e`.
+- [x] Playwright with a `webServer` on `pnpm dev`; `e2e/smoke.spec.ts` asserts `/` returns 200 and the body background is `rgb(243, 245, 247)`.
+- [x] Prettier config; run `pnpm format`.
+- [x] Commit: `chore: upgrade to Next 16 and reset to SadhuG foundation`.
 
 ## Notes
 

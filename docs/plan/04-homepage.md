@@ -13,12 +13,12 @@
 
 ## Tasks
 
-- [ ] Extract homepage copy into `src/content/home.ts` (typed).
-- [ ] `src/components/home/{hero,work-row,services,process,about,contact-section}.tsx`; shared `device-scene.tsx` in `src/components/site/`.
-- [ ] Compose `src/app/page.tsx`.
-- [ ] Test `tests/home.test.tsx`: three work rows render, in order Landon → Om → Octoreal, each linking to its slug.
-- [ ] Previews at 1440/390 vs Figma; fix differences over ~4 px.
-- [ ] Commit: `feat: homepage`.
+- [x] Extract homepage copy into `src/content/home.ts` (typed).
+- [x] `src/components/home/{hero,work-row,services,process,about,contact-section}.tsx`; shared `device-scene.tsx` in `src/components/site/`.
+- [x] Compose `src/app/page.tsx`.
+- [x] Test `tests/home.test.tsx`: three work rows render, in order Landon → Om → Octoreal, each linking to its slug.
+- [x] Previews at 1440/390 vs Figma; fix differences over ~4 px.
+- [x] Commit: `feat: homepage`.
 
 ## Depends on
 

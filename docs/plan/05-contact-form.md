@@ -16,13 +16,13 @@
 
 ## Tasks
 
-- [ ] `src/lib/contact/schema.ts`: `validateEnquiry(values: EnquiryInput): { ok: true } | { ok: false; errors: Partial<Record<keyof EnquiryInput, string>> }`. Tests: empty form → errors for name, email, studio, fit, services, message, none for phone; bad email → email error; "I don't know yet" alone satisfies services.
-- [ ] `src/lib/contact/send.ts`: `sendEnquiry(values: EnquiryInput, fetchImpl = fetch): Promise<{ ok: true } | { ok: false; reason: 'network' | 'rejected' | 'not-configured' }>`; POST JSON with `Accept: application/json`. Tests with a fake fetch: 200 → ok; 422 → rejected; throw → network; missing id → not-configured.
-- [ ] `src/components/contact/{contact-form,choice-chips,sent-summary,next-steps}.tsx`; `ringForm()` exported for Phase 03's link.
-- [ ] Test `tests/contact/form.test.tsx`: submitting empty shows errors and doesn't call send; valid submit shows Sent with the entered name; double-click sends once (button disabled while sending).
-- [ ] `src/app/contact/page.tsx`; replace the homepage placeholder.
-- [ ] Previews: empty, filled, clicked, sent — desktop and phone vs Figma.
-- [ ] Commit: `feat: contact form with Formspree`.
+- [x] `src/lib/contact/schema.ts`: `validateEnquiry(values: EnquiryInput): { ok: true } | { ok: false; errors: Partial<Record<keyof EnquiryInput, string>> }`. Tests: empty form → errors for name, email, studio, fit, services, message, none for phone; bad email → email error; "I don't know yet" alone satisfies services.
+- [x] `src/lib/contact/send.ts`: `sendEnquiry(values: EnquiryInput, fetchImpl = fetch): Promise<{ ok: true } | { ok: false; reason: 'network' | 'rejected' | 'not-configured' }>`; POST JSON with `Accept: application/json`. Tests with a fake fetch: 200 → ok; 422 → rejected; throw → network; missing id → not-configured.
+- [x] `src/components/contact/{contact-form,choice-chips,sent-summary,next-steps}.tsx`; `ringForm()` exported for Phase 03's link.
+- [x] Test `tests/contact/form.test.tsx`: submitting empty shows errors and doesn't call send; valid submit shows Sent with the entered name; double-click sends once (button disabled while sending).
+- [x] `src/app/contact/page.tsx`; replace the homepage placeholder.
+- [x] Previews: empty, filled, clicked, sent — desktop and phone vs Figma.
+- [x] Commit: `feat: contact form with Formspree`.
 
 ## Depends on
 
