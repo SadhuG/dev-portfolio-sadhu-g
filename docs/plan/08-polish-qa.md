@@ -14,12 +14,12 @@
 
 ## Tasks
 
-- [ ] Metadata, sitemap, robots, OG.
-- [ ] Lighthouse runs; fix findings.
-- [ ] Playwright: no horizontal scroll at 320, 390, 768, 1024, 1440 on every route.
-- [ ] Final side-by-side preview set; share with the user.
-- [ ] README rewritten for the new site (how to run, env var).
-- [ ] Commit: `chore: polish and QA`; update overview statuses.
+- [x] Metadata, sitemap, robots, OG.
+- [x] Lighthouse runs; fix findings.
+- [x] Playwright: no horizontal scroll at 320, 390, 768, 1024, 1440 on every route.
+- [x] Final side-by-side preview set; share with the user.
+- [x] README rewritten for the new site (how to run, env var).
+- [x] Commit: `chore: polish and QA`; update overview statuses.
 
 ## Depends on
 

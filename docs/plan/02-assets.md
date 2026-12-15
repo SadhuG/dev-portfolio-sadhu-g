@@ -15,12 +15,12 @@
 
 ## Tasks
 
-- [ ] Ask the user to click the **Sitemap** page in Figma once; read slugs from frame `10293:3253`; write them into the overview's Routes line.
-- [ ] List the image-bearing nodes in each Design frame (script: find nodes with IMAGE fills or groups named scene/device).
-- [ ] Export with `save_screenshots`/`exportAsync` at scale 2 into `public/images/…`.
-- [ ] Copy brand files into `public/brand/` and `src/app/` (favicon.ico, icon.svg, apple-icon.png).
-- [ ] Write `src/content/images.ts`; test `tests/images.test.ts`: every `Img.src` file exists in `public/` and `width`/`height` are > 0.
-- [ ] Commit: `feat: add design assets`.
+- [x] Ask the user to click the **Sitemap** page in Figma once; read slugs from frame `10293:3253`; write them into the overview's Routes line.
+- [x] List the image-bearing nodes in each Design frame (script: find nodes with IMAGE fills or groups named scene/device).
+- [x] Export with `save_screenshots`/`exportAsync` at scale 2 into `public/images/…`.
+- [x] Copy brand files into `public/brand/` and `src/app/` (favicon.ico, icon.svg, apple-icon.png).
+- [x] Write `src/content/images.ts`; test `tests/images.test.ts`: every `Img.src` file exists in `public/` and `width`/`height` are > 0.
+- [x] Commit: `feat: add design assets`.
 
 ## Depends on
 

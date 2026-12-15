@@ -13,12 +13,12 @@
 
 ## Tasks
 
-- [ ] `src/content/legal/{privacy,how-i-work,terms}.ts` as `LegalPage`.
-- [ ] `src/components/legal/legal-layout.tsx` (matches `10307:7974`); three routes.
-- [ ] `src/app/not-found.tsx`.
-- [ ] Playwright: the three routes return 200 and show their h1; a random path shows "404".
-- [ ] Previews at 1440/390.
-- [ ] Commit: `feat: legal pages and 404`.
+- [x] `src/content/legal/{privacy,how-i-work,terms}.ts` as `LegalPage`.
+- [x] `src/components/legal/legal-layout.tsx` (matches `10307:7974`); three routes.
+- [x] `src/app/not-found.tsx`.
+- [x] Playwright: the three routes return 200 and show their h1; a random path shows "404".
+- [x] Previews at 1440/390.
+- [x] Commit: `feat: legal pages and 404`.
 
 ## Depends on
 

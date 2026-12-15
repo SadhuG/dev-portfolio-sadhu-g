@@ -15,13 +15,13 @@
 
 ## Tasks
 
-- [ ] `src/components/ui/button.tsx` restyle (shadcn CVA); test variants render the cobalt class.
-- [ ] `src/components/site/logo.tsx`, `top-bar.tsx`, `phone-menu.tsx` (shadcn Sheet/Dialog full-screen), `footer.tsx`, `start-project-link.tsx`, `page-shell.tsx`.
-- [ ] Nav items in `src/content/site.ts`: `nav`, `socials`, `legalLinks`, `email`.
-- [ ] Tests (`tests/site/phone-menu.test.tsx`): opening shows links; Escape closes and returns focus to the Menu button; Close has the accessible name "Close menu".
-- [ ] Wire `page-shell` into `layout.tsx`.
-- [ ] Screenshots of shell at 1440/390 and menu open vs Figma `10321:1272`.
-- [ ] Commit: `feat: site shell`.
+- [x] `src/components/ui/button.tsx` restyle (shadcn CVA); test variants render the cobalt class.
+- [x] `src/components/site/logo.tsx`, `top-bar.tsx`, `phone-menu.tsx` (shadcn Sheet/Dialog full-screen), `footer.tsx`, `start-project-link.tsx`, `page-shell.tsx`.
+- [x] Nav items in `src/content/site.ts`: `nav`, `socials`, `legalLinks`, `email`.
+- [x] Tests (`tests/site/phone-menu.test.tsx`): opening shows links; Escape closes and returns focus to the Menu button; Close has the accessible name "Close menu".
+- [x] Wire `page-shell` into `layout.tsx`.
+- [x] Screenshots of shell at 1440/390 and menu open vs Figma `10321:1272`.
+- [x] Commit: `feat: site shell`.
 
 ## Depends on
 
