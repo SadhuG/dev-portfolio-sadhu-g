@@ -5,13 +5,15 @@ import { Process } from "@/components/home/process";
 import { Services } from "@/components/home/services";
 import { Work } from "@/components/home/work";
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/site/json-ld";
+import { homeJsonLd, pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta("/");
 
 export default function Home() {
   return (
     <main>
+      <JsonLd data={homeJsonLd()} />
       <Hero />
       <Work />
       <Services />

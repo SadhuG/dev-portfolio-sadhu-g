@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
 import { Footer } from "@/components/site/footer";
 import { TopBar } from "@/components/site/top-bar";
-import { siteUrl } from "@/lib/seo";
+import { siteDescription, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,8 +13,7 @@ export const metadata: Metadata = {
     default: "SadhuG: websites designed and built by Sudhansh Singh",
     template: "%s · SadhuG",
   },
-  description:
-    "I design and build websites, landing pages and custom tools for studios, agencies and small businesses, so the right clients find you, trust what they see and get in touch.",
+  description: siteDescription,
   applicationName: "SadhuG",
   authors: [{ name: "Sudhansh Singh" }],
   creator: "Sudhansh Singh",
