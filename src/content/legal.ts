@@ -56,7 +56,7 @@ export const privacy: LegalPage = {
       id: "cookies-and-analytics",
       heading: "Cookies and analytics",
       body: [
-        "No cookies. Page counts come from cookieless analytics that don’t identify you.",
+        "No cookies. Page counts and page load times come from cookieless analytics that don’t identify you.",
       ],
     },
     {
