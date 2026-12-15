@@ -36,7 +36,7 @@ export function pageMeta(
   };
 }
 
-/** 1200×630 JPG share card for a case study (made from its main scene; LinkedIn and WhatsApp skip WebP). */
+/** 1200×630 JPG share card for a case study. Designed in Figma (Brand kit page, "Project card" component) and exported here; JPG because LinkedIn and WhatsApp skip WebP. */
 export function caseStudyOgImage(study: CaseStudy) {
   return {
     url: `/images/work/${study.slug}/og.jpg`,
